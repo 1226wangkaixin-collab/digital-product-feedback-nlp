@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" role="img" aria-labelledby="title">
+<title id="title">Replika themes across the research corpus</title>
+<rect width="780" height="320" rx="16" fill="#faf7ff"/>
+<g font-family="system-ui,sans-serif" fill="#241b38">
+<text x="26" y="39" font-size="24" font-weight="700">Replika themes across the research corpus</text>
+<text x="26" y="65" font-size="14" fill="#504561">993,492 cleaned documents · categories can overlap</text>
+<text x="26" y="107" font-size="14">Sexual Content</text><rect x="260" y="93" width="256.1" height="15" rx="4" fill="#63449a"/><text x="560" y="107" font-size="14">71,467 · 7.19%</text>
+<text x="26" y="142" font-size="14">Avatar Personalization</text><rect x="260" y="128" width="166.7" height="15" rx="4" fill="#63449a"/><text x="560" y="142" font-size="14">46,498 · 4.68%</text>
+<text x="26" y="177" font-size="14">Affective Bond</text><rect x="260" y="163" width="126.1" height="15" rx="4" fill="#63449a"/><text x="560" y="177" font-size="14">35,173 · 3.54%</text>
+<text x="26" y="212" font-size="14">Memory and Inconsistency</text><rect x="260" y="198" width="78.7" height="15" rx="4" fill="#63449a"/><text x="560" y="212" font-size="14">21,971 · 2.21%</text>
+<text x="26" y="247" font-size="14">Conversational Discomfort</text><rect x="260" y="233" width="65.9" height="15" rx="4" fill="#63449a"/><text x="560" y="247" font-size="14">18,332 · 1.85%</text>
+<text x="26" y="282" font-size="14">Personality Disappointment</text><rect x="260" y="268" width="47.7" height="15" rx="4" fill="#63449a"/><text x="560" y="282" font-size="14">13,315 · 1.34%</text>
+</g></svg>
